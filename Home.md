@@ -19,6 +19,7 @@ A princípio o projeto será feito para ser utilizado apenas em navegadores (chr
 |Montar uma grade horária semanal|Facilitar a visualização e montagem da grade horária|Feita manualmente, sem controle algum|Montagem automática e online|Alta|
 |Determinar o conteúdo por aluno|Permitir o professor determinar e saber qual o conteúdo será dado em determinado período|Não há. O conteúdo é ministrado de acordo com a evolução do aluno|Permitir que o professor grave previamente no sistema a matéria (provavelmente por hora aula)|Média|
 |Cálculo de valores (mensalidade?)|Determinar o valor total que o professor ganha e também por aluno|Não há. O cálculo é feito manualmente.|Automatizar o cálculo, fazendo o sistema exigir a inserção do valor da aula (determinar se por mês ou hora/aula)|Média|
+
 **Capacidades:**
 
 |Benefícios para o cliente|Recursos de|
