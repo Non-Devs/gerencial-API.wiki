@@ -1,0 +1,40 @@
+## **Sistema de gerenciamento escolar**	
+
+Situação problema: Dificuldade na montagem de uma grade horária e definição de conteúdo para os alunos.
+**Objetivo**
+
+A ideia do projeto é montar um sistema  voltado para professores de reforço autônomos com o intuito de facilitar o gerenciamento financeiro, dos alunos e conteúdo ministrado.
+
+**Tecnologias:**
+
+Para o back-end será usado o framework Laravel como uma API REST
+
+**Plataformas:**
+
+A princípio o projeto será feito para ser utilizado apenas em navegadores (chrome, firefox...) porém caso feita no formato de api no futuro poderá ser feito aplicativo mobile.
+**Principais necessidades do usuário:**
+
+|Necessidade|Interesses|Solução atual|Solução proposta|Prioridade|
+|-|---|---|---|---|
+|Montar uma grade horária semanal|Facilitar a visualização e montagem da grade horária|Feita manualmente, sem controle algum|Montagem automática e online|Alta|
+|Determinar o conteúdo por aluno|Permitir o professor determinar e saber qual o conteúdo será dado em determinado período|Não há. O conteúdo é ministrado de acordo com a evolução do aluno|Permitir que o professor grave previamente no sistema a matéria (provavelmente por hora aula)|Média|
+|Cálculo de valores (mensalidade?)|Determinar o valor total que o professor ganha e também por aluno|Não há. O cálculo é feito manualmente.|Automatizar o cálculo, fazendo o sistema exigir a inserção do valor da aula (determinar se por mês ou hora/aula)|Média|
+**Capacidades:**
+
+|Benefícios para o cliente|Recursos de|
+|-|-|
+|Consulta rápida aos alunos|Banco de dados|
+|Visualização da parte financeira|Funcionalidade do sistema|
+|???|???|
+
+**Recursos do sistema:**
+
+* **Sistema de autenticação**
+* **Criação de usuário**
+* **Níveis de acesso:** algo bem básico. Inicialmente apenas uma diferenciação entre ADM e professores. Pode ser que no futuro existam outros tipos de usuários, porém esse não é o foco.
+* **Calendário semanal:** onde o professor poderá ver os alunos num formato de tabela, sabendo os dias e horários das aulas.
+
+
+**Alternativas e concorrentes:**
+
+Sponte, um bem completo.E também o Sophia. O diferencial do nosso projeto é ser mais voltado para professores de reforço/autônomos.
