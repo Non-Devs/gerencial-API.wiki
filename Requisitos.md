@@ -8,3 +8,6 @@
 
 * **Histórico de aulas**: A princípio somente para exibir quais os conteúdos já foram lecionados. Futuramente pode-se pensar em adicionar coisas como desempenho do aluno, presença, etc.
 
+* **Visualização de aulas:** A visualização será semanal, em formato de tabela. Cada aula terá 1 hora de duração, e os horários de aula serão das 08:00 às 12:00 e 14:00 às 18:30.
+
+* **Visualização dos alunos:**  Os alunos poderão ser vistos numa lista ou na grade horária. Compoem os dados dos alunos: Nome (do aluno e dos responsáveis), idade, escola, série,contato, endereço, disciplina.
