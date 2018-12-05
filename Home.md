@@ -7,7 +7,7 @@ A ideia do projeto é montar um sistema  voltado para professores de reforço au
 
 **Tecnologias:**
 
-Para o back-end será usado o framework **Django **como uma API REST. A princípio seria utilizado o framework Laravel, porém pelo fato de pouca documentação de uso como API a ideia foi descartada.
+Para o back-end será usado o framework **Django** como uma API REST. A princípio seria utilizado o framework Laravel, porém pelo fato de pouca documentação de uso como API a ideia foi descartada.
 
 **Plataformas:**
 
@@ -26,6 +26,7 @@ A princípio o projeto será feito para ser utilizado apenas em navegadores (chr
 |-|-|
 |Consulta rápida aos alunos|Banco de dados|
 |Visualização da parte financeira|Funcionalidade do sistema|
+
 (Ainda em construção)
 
 **Recursos do sistema:**
@@ -35,4 +36,4 @@ Ver [Requisitos](https://github.com/Non-Devs/gerencial-API/wiki/Requisitos)
 
 **Alternativas e concorrentes:**
 
-Sponte, um bem completo.E também o Sophia. O diferencial do nosso projeto é ser mais voltado para professores de reforço/autônomos.
+Sponte, um bem completo. E também o Sophia. O diferencial do nosso projeto é ser mais voltado para professores de reforço/autônomos.
