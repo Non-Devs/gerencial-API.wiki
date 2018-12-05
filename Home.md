@@ -7,7 +7,7 @@ A ideia do projeto é montar um sistema  voltado para professores de reforço au
 
 **Tecnologias:**
 
-Para o back-end será usado o framework Laravel como uma API REST
+Para o back-end será usado o framework **Django **como uma API REST. A princípio seria utilizado o framework Laravel, porém pelo fato de pouca documentação de uso como API a ideia foi descartada.
 
 **Plataformas:**
 
