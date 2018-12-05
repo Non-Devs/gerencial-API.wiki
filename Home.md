@@ -26,14 +26,11 @@ A princípio o projeto será feito para ser utilizado apenas em navegadores (chr
 |-|-|
 |Consulta rápida aos alunos|Banco de dados|
 |Visualização da parte financeira|Funcionalidade do sistema|
-|???|???|
+(Ainda em construção)
 
 **Recursos do sistema:**
 
-* **Sistema de autenticação**
-* **Criação de usuário**
-* **Níveis de acesso:** algo bem básico. Inicialmente apenas uma diferenciação entre ADM e professores. Pode ser que no futuro existam outros tipos de usuários, porém esse não é o foco.
-* **Calendário semanal:** onde o professor poderá ver os alunos num formato de tabela, sabendo os dias e horários das aulas.
+Ver [Requisitos](https://github.com/Non-Devs/gerencial-API/wiki/Requisitos)
 
 
 **Alternativas e concorrentes:**
