@@ -1,0 +1,11 @@
+## API (Django REST)
+* [Documentação Django REST](https://www.django-rest-framework.org/)
+* [Cokiecutter Django REST](https://github.com/agconti/cookiecutter-django-rest)
+* [Deploy no heroku](https://gist.github.com/prodeveloper/68e3545dc645f3107b2415211ab36a20)
+* [Deploy contínuo](https://semaphoreci.com/community/tutorials/writing-testing-and-deploying-a-django-api-to-heroku-with-semaphore)
+* [Tutorial 1](https://www.youtube.com/watch?v=5d-zaQ69-5s&list=PL1WVjBsN-_NJ4urkLt7iVDocVu_ZQgVzF), [Tutorial 2](https://www.youtube.com/watch?v=XMu0T6L2KRQ&list=PLEsfXFp6DpzTOcOVdZF-th7BS_GYGguAS)
+
+## Front end (React.JS)
+* [Documentação](https://reactjs.org/)
+* [Deploy contínuo](https://medium.freecodecamp.org/how-to-set-up-continuous-integration-and-deployment-for-your-react-app-d09ae4525250)
+* [Tutorial](https://www.youtube.com/watch?v=iHqa6ojKnHI&index=1&list=PLL0TiOXBeDai6x37_wQwWX6_qNZUM4FBm)
