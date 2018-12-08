@@ -22,7 +22,7 @@ A partir de agora você estará dentro da venv. O texto `(virtualenv)` ficará p
 > Por que usar uma venv? Usando VirtualEnv você isola as dependências de um projeto das de outros, facilitando o desenvolvimento e reduzindo o risco de incompatilibilidades. Para mais informações clique [aqui](https://pythonacademy.com.br/blog/python-e-virtualenv-como-programar-em-ambientes-virtuais)
 
 Atualize a Virtual venv para a última versão disponível:
-```python
+```
 pip install --upgrade pip
 ```
 Para a instalação do Django poderíamos utilizar o `pip install (...)`, porém para fins de padronização iremos criar um arquivo chamado `requirements.txt` e adicionar o seguinte texto nele:
