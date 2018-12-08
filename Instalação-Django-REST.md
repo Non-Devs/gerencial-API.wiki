@@ -32,7 +32,7 @@ Django~=2.1.4
 djangorestframework==3.7.7 
 ```
 
-E executar o seguinte comando para a instalação: 
+Após salvar o arquivo execute o seguinte comando para a instalação: 
 ```
 pip install -r requirements.txt
 ```
