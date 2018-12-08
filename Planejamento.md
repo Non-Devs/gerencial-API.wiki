@@ -1,19 +1,21 @@
 O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, trabalharemos com sprints. Cada sprint terá duração de 7 dias, iniciando-se no sábado e terminando sexta-feira. 
 
 * Como serão realizadas as sprints?
-    * Duplas de pareamento ou individual?
-    * Separar front e back por pessoa?
+    * Duplas de pareamento para as sprints iniciais. Estão planejados encontros presenciais também. Conforme adquirirmos conhecimento poderemos montar tasks individuais, desde que hava garantias de que haverá nivelamento de conhecimento nelas.
+    * Não haverá separação de front e back por pessoa, visto que isso seria prejudicial ao nivelamento.
 
 * Seguir o fluxo do git flow?
+    * Sim. [(Referência aqui)](https://medium.com/trainingcenter/utilizando-o-fluxo-git-flow-e63d5e0d5e04) 
 
 * Começar e terminar a API ou intercalar o desenvolvimento entre front/back?
+    * Montar o alicerce da API e então partir para o front. A partir daí o desenvolvimento front/back será feito conforme o desenrolar do projeto.
 
 ### Sprint 0 
 * **Período:** 08/12 a 14/12
 * **Pontos planejados:**
-    * Foco no Django REST. Realização de tutoriais e nivelamento de conhecimento.  
-    * Estudar a estrutura arquitetural do Django REST e Class Based View.
-    * (A confirmar) Criar o projeto com o cookiecutter e upar no repositório.
+    * Foco no Django REST. Realização de [tutoriais](https://www.youtube.com/watch?v=5d-zaQ69-5s&list=PL1WVjBsN-_NJ4urkLt7iVDocVu_ZQgVzF) e nivelamento de conhecimento.  
+    * Estudar a estrutura arquitetural do Django REST e [Class Based View](http://pythonclub.com.br/django-rest-framework-class-based-views.html).
+    * Criar o projeto com o cookiecutter e upar no repositório.
 
 ### Sprint 1
 * **Período:** 15/12 a 21/12
