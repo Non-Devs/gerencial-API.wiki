@@ -29,7 +29,7 @@ Para a instalação do Django poderíamos utilizar o `pip install (...)`, porém
 
 ```
 Django~=2.1.4
-djangorestframework==3.7.7 
+djangorestframework==3.8.2 
 ```
 
 Após salvar o arquivo execute o seguinte comando para a instalação: 
@@ -37,4 +37,9 @@ Após salvar o arquivo execute o seguinte comando para a instalação:
 pip install -r requirements.txt
 ```
 
-Pronto! Caso nenhum erro tenha acontecido então você está pronto para criar o projeto.
+Pronto! Caso nenhum erro tenha acontecido então você está pronto para criar o projeto.Caso queira ter a certeza que de o django foi instalado, apenas digite o comando `python -m django --version`. A saída deverá ser `2.1.4`. 
+Para criar o projeto Django, digite o seguinte comando (certifique-se de estar numa venv):
+```
+django-admin startproject meu-projeto
+```
+Com isso, seu projeto Django estará criado
