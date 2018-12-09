@@ -42,4 +42,4 @@ Para criar o projeto Django, digite o seguinte comando (certifique-se de estar n
 ```
 django-admin startproject meu-projeto
 ```
-Com isso, seu projeto Django estará criado
+Com isso, seu projeto Django estará criado. Para a instalação do Django REST, ver [tutorial](https://www.django-rest-framework.org/) (será montado com mais detalhes aqui)
