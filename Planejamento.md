@@ -21,3 +21,15 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Período:** 15/12 a 21/12
 * **Pontos planejados:**
     * Em planejamento...
+
+### *Sprint 2
+* Obs.: Período de natal
+* **Período:** 22/12 a 28/12
+* **Pontos planejados:**
+    * Em planejamento...
+
+### *Sprint 3
+* Obs.: Ano novo
+* **Período:** 29/12 a 04/01
+* **Pontos planejados:**
+    * Em planejamento...
