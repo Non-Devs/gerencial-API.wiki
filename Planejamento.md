@@ -68,3 +68,14 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Período:** 16/02 a 22/02
 * **Pontos planejados:**
     * Em planejamento...
+
+### Sprint 11
+* **Período:** 23/02 a 01/03
+* **Pontos planejados:**
+    * Em planejamento...
+
+### *Sprint 12 (Última?)
+* Obs.: Carnaval e provável fechamento do projeto.
+* **Período:** 02/03 a 08/03
+* **Pontos planejados:**
+    * Em planejamento...
