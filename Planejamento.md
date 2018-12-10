@@ -33,3 +33,38 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Período:** 29/12 a 04/01
 * **Pontos planejados:**
     * Em planejamento...
+
+### Sprint 4
+* **Período:** 05/01 a 11/01
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 5
+* **Período:** 12/01 a 18/01
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 6
+* **Período:** 19/01 a 25/01
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 7
+* **Período:** 26/01 a 01/02
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 8
+* **Período:** 02/02 a 08/02
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 9
+* **Período:** 09/02 a 15/02
+* **Pontos planejados:**
+    * Em planejamento...
+
+### Sprint 10
+* **Período:** 16/02 a 22/02
+* **Pontos planejados:**
+    * Em planejamento...
