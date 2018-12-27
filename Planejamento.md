@@ -41,13 +41,19 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * Obs.: Período de natal
 * **Período:** 22/12 a 28/12
 * **Pontos planejados:**
-    * Em planejamento...
+    * Nada planejado. 
 
 ### *Sprint 3
 * Obs.: Ano novo
 * **Período:** 29/12 a 04/01
 * **Pontos planejados:**
-    * Em planejamento...
+    * Montagem da documentação:
+      * Documento de arquitetura
+      * Mapa de requisitos
+    * Finalizar o deploy no Heroku
+    * Adicionar os campos `área de atuação` e `sexo` ao usuário base (professor)
+    * CRUD Alunos
+    * CRUD AUlas
 
 ### Sprint 4
 * **Período:** 05/01 a 11/01
