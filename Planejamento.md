@@ -28,14 +28,12 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 ### Sprint 1
 * **Período:** 15/12 a 21/12
 * **Pontos planejados:**
-    * Montagem da documentação (obs.: confecção inicial. Todos os docs deverão ir para a pasta **docs** do repositório, e não a wiki):
+    * Montagem da documentação:
       * Documento de visão
-      * Documento de arquitetura
-      * Especificação suplementar (a confirmar)
       * Mapa de requisitos
-     * Deploy da documentação (provavelmente com mkdocs)
+     * Deploy da documentação
      * CI/CD da api
-     * Deploy da api no Heroku (mesmo que o básico dela)
+     * Deploy da api no Heroku
 
 ### *Sprint 2
 * Obs.: Período de natal
@@ -53,12 +51,14 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
     * Finalizar o deploy no Heroku
     * Adicionar os campos `área de atuação` e `sexo` ao usuário base (professor)
     * CRUD Alunos
-    * CRUD AUlas
+    * CRUD Aulas
 
 ### Sprint 4
 * **Período:** 05/01 a 11/01
 * **Pontos planejados:**
-    * Em planejamento...
+    * Ajustes na API (Verificar o que for necessário de acordo com a Sprint 3)
+    * Criação inicial do projeto em react e push pro repositório do Front
+    * CI/CD do front-end
 
 ### Sprint 5
 * **Período:** 12/01 a 18/01
