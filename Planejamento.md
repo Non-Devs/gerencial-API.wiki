@@ -44,9 +44,6 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * Obs.: Ano novo
 * **Período:** 29/12 a 04/01
 * **Pontos planejados:**
-    * ~~Montagem da documentação:~~
-      * ~~Documento de arquitetura~~
-      * ~~Mapa de requisitos~~(Ignorado temporariamente)
     * Finalizar o deploy no Heroku
     * Adicionar os campos `área de atuação`, `sexo` e `aniversário` ao usuário base (professor)
     * Ajustes na API 
@@ -61,6 +58,7 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Pontos planejados:**
     * CRUD Alunos
     * CRUD Aulas 
+    * Montagem dos protótipos do Front-end
     * _Criação inicial do projeto em react e push pro repositório do Front_ (Opcional)
     * _CI/CD do front-end_ (Opcional)
 
@@ -69,7 +67,8 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Pontos planejados:**
     * Criação inicial do projeto em react e push pro repositório do Front
     * CI/CD do front-end
-    * Adição de testes para o front-end (opcional)
+    * Deploy do front-end
+    * _Adição de testes para o front-end_ (Opcional)
 
 ### Sprint 6
 * **Período:** 19/01 a 25/01
@@ -80,12 +79,13 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 ### Sprint 7
 * **Período:** 26/01 a 01/02
 * **Pontos planejados:**
-    * Em planejamento...
+    * Criação da página "CRUD Alunos"
+    * Criação da página "CRUD Aulas"
 
 ### Sprint 8
 * **Período:** 02/02 a 08/02
 * **Pontos planejados:**
-    * Em planejamento...
+    * Criação da página "Calendário de aulas"
 
 ### Sprint 9
 * **Período:** 09/02 a 15/02
@@ -100,7 +100,9 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 ### Sprint 11
 * **Período:** 23/02 a 01/03
 * **Pontos planejados:**
-    * Em planejamento...
+    * Montagem da documentação:
+      * Documento de arquitetura
+      * Mapa de requisitos
 
 ### *Sprint 12 (Última?)
 * Obs.: Carnaval e provável fechamento do projeto.
@@ -120,16 +122,17 @@ Panejamento inicial (os números não indicam ordem alguma):
 6. ~~Deploy da API~~
 
 ##### Front-end
-1. Interface de login,logout e cadastro
-2. Interface do CRUD alunos
-3. Interface do CRUD aulas
-4. Interface do calendário de aulas.
-5. CI/CD do front
-6. Deploy do front
-6. Adição de testes (à confirmar)
+1. Prototipagem do front-end
+2. Interface de login,logout e cadastro
+3. Interface do CRUD alunos
+4. Interface do CRUD aulas
+5. Interface do calendário de aulas.
+6. CI/CD do front
+7. Deploy do front
+8. Adição de testes (à confirmar)
 
 ##### Documentação 
-1. ~~Portar a documentação para mkdocs~~~
+1. ~~Portar a documentação para mkdocs~~
 2. ~~Confecção do documento de visão~~
 3. Confecção do documento de arquitetura
 4. Confecção do mapa de requisitos
