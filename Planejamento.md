@@ -30,7 +30,6 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Pontos planejados:**
     * Montagem da documentação:
       * Documento de visão
-      * Mapa de requisitos
      * Deploy da documentação
      * CI/CD da api
      * Deploy da api no Heroku
@@ -45,30 +44,38 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * Obs.: Ano novo
 * **Período:** 29/12 a 04/01
 * **Pontos planejados:**
-    * Montagem da documentação:
-      * Documento de arquitetura
-      * Mapa de requisitos
+    * ~~Montagem da documentação:~~
+      * ~~Documento de arquitetura~~
+      * ~~Mapa de requisitos~~(Ignorado temporariamente)
     * Finalizar o deploy no Heroku
-    * Adicionar os campos `área de atuação` e `sexo` ao usuário base (professor)
-    * CRUD Alunos
-    * CRUD Aulas
+    * Adicionar os campos `área de atuação`, `sexo` e `aniversário` ao usuário base (professor)
+    * Ajustes na API 
+      * Ajustar as configurações de teste (pytest)
+      * Adicionar testes para o app User (se for o caso)
+      * Mover a pasta de configurações (config) um nível acima, de forma que fique externa ao projeto.
+ 
 
 ### Sprint 4
+* **Ajustes finais na API**
 * **Período:** 05/01 a 11/01
 * **Pontos planejados:**
-    * Ajustes na API (Verificar o que for necessário de acordo com a Sprint 3)
-    * Criação inicial do projeto em react e push pro repositório do Front
-    * CI/CD do front-end
+    * CRUD Alunos
+    * CRUD Aulas 
+    * _Criação inicial do projeto em react e push pro repositório do Front_ (Opcional)
+    * _CI/CD do front-end_ (Opcional)
 
 ### Sprint 5
 * **Período:** 12/01 a 18/01
 * **Pontos planejados:**
-    * Em planejamento...
+    * Criação inicial do projeto em react e push pro repositório do Front
+    * CI/CD do front-end
+    * Adição de testes para o front-end (opcional)
 
 ### Sprint 6
 * **Período:** 19/01 a 25/01
 * **Pontos planejados:**
-    * Em planejamento...
+    * Criação da página de autenticação (login/logout)
+    * Criação da página "Criar usuário"
 
 ### Sprint 7
 * **Período:** 26/01 a 01/02
@@ -104,14 +111,25 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 # Backlog 
 Panejamento inicial (os números não indicam ordem alguma): 
 
-1. Portar a documentação para mkdocs
-2. (API)Editar o usuário padrão (Professor)
-3. (API)Criar o CRUD dos alunos
-4. (API)Criar o CRUD das aulas
-5. (React)Interface de login,logout e cadastro
-6. (React)Interface do CRUD alunos
-7. (React)Interface do CRUD aulas
-8. (React)Interface do calendário de aulas.
-9. Confecção da documentação (ver Sprint 2)
-10. CI/CD (API e Front)
-11. Deploy (API e Front)
+##### API
+1. ~~CI/CD da API~~
+2. Editar o usuário padrão (Professor)
+3. Criar o CRUD dos alunos
+4. Criar o CRUD das aulas
+5. Melhora na cobertura de testes
+6. ~~Deploy da API~~
+
+##### Front-end
+1. Interface de login,logout e cadastro
+2. Interface do CRUD alunos
+3. Interface do CRUD aulas
+4. Interface do calendário de aulas.
+5. CI/CD do front
+6. Deploy do front
+6. Adição de testes (à confirmar)
+
+##### Documentação 
+1. ~~Portar a documentação para mkdocs~~~
+2. ~~Confecção do documento de visão~~
+3. Confecção do documento de arquitetura
+4. Confecção do mapa de requisitos
