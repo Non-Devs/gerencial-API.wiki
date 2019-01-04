@@ -1,6 +1,32 @@
-O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, trabalharemos com sprints. Cada sprint terá duração de 7 dias, iniciando-se no sábado e terminando sexta-feira. 
+# Backlog 
+Panejamento inicial (os números não indicam ordem alguma): 
 
-#### **Um rascunho do [Backlog](#backlog) pode ser visto ao final dessa página.**
+##### API
+1. ~~CI/CD da API~~
+2. Editar o usuário padrão (Professor)
+3. Criar o CRUD dos alunos
+4. Criar o CRUD das aulas
+5. Melhora na cobertura de testes
+6. ~~Deploy da API~~
+
+##### Front-end
+1. Prototipagem do front-end
+2. Interface de login,logout e cadastro
+3. Interface do CRUD alunos
+4. Interface do CRUD aulas
+5. Interface do calendário de aulas.
+6. CI/CD do front
+7. Deploy do front
+8. Adição de testes (à confirmar)
+
+##### Documentação 
+1. ~~Portar a documentação para mkdocs~~
+2. ~~Confecção do documento de visão~~
+3. Confecção do documento de arquitetura
+4. Confecção do mapa de requisitos
+5. Atualizar a documentação para o idioma en_us
+
+O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, trabalharemos com sprints. Cada sprint terá duração de 7 dias, iniciando-se no sábado e terminando sexta-feira. 
 
 * Como serão realizadas as sprints?
     * Duplas de pareamento para as sprints iniciais. Estão planejados encontros presenciais também. Conforme adquirirmos conhecimento poderemos montar tasks individuais, desde que hava garantias de que haverá nivelamento de conhecimento nelas.
@@ -109,30 +135,3 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 * **Período:** 02/03 a 08/03
 * **Pontos planejados:**
     * Em planejamento...
-
-# Backlog 
-Panejamento inicial (os números não indicam ordem alguma): 
-
-##### API
-1. ~~CI/CD da API~~
-2. Editar o usuário padrão (Professor)
-3. Criar o CRUD dos alunos
-4. Criar o CRUD das aulas
-5. Melhora na cobertura de testes
-6. ~~Deploy da API~~
-
-##### Front-end
-1. Prototipagem do front-end
-2. Interface de login,logout e cadastro
-3. Interface do CRUD alunos
-4. Interface do CRUD aulas
-5. Interface do calendário de aulas.
-6. CI/CD do front
-7. Deploy do front
-8. Adição de testes (à confirmar)
-
-##### Documentação 
-1. ~~Portar a documentação para mkdocs~~
-2. ~~Confecção do documento de visão~~
-3. Confecção do documento de arquitetura
-4. Confecção do mapa de requisitos
