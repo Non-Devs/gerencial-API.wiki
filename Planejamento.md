@@ -25,6 +25,11 @@ Panejamento inicial (os números não indicam ordem alguma):
 3. Confecção do documento de arquitetura
 4. Confecção do mapa de requisitos
 5. Atualizar a documentação para o idioma en_us
+6. Adicionar documentação da API
+
+##### CI/CD
+1. Adicionar Verificação de PEP8 nos PR's (API) 
+
 
 O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, trabalharemos com sprints. Cada sprint terá duração de 7 dias, iniciando-se no sábado e terminando sexta-feira. 
 
@@ -78,13 +83,13 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
       * Mover a pasta de configurações (config) um nível acima, de forma que fique externa ao projeto.
  
 
-### Sprint 4
+### Sprint 4 (1/3 do plnejado)
 * **Ajustes finais na API**
 * **Período:** 05/01 a 11/01
 * **Pontos planejados:**
     * CRUD Alunos
     * CRUD Aulas 
-    * Montagem dos protótipos do Front-end
+    * _Montagem dos protótipos do Front-end_ (Opcional)
     * _Criação inicial do projeto em react e push pro repositório do Front_ (Opcional)
     * _CI/CD do front-end_ (Opcional)
 
@@ -94,29 +99,34 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
     * Criação inicial do projeto em react e push pro repositório do Front
     * CI/CD do front-end
     * Deploy do front-end
-    * _Adição de testes para o front-end_ (Opcional)
+    * Montagem dos protótipos do Front-end (wireframe)
+
 
 ### Sprint 6
 * **Período:** 19/01 a 25/01
 * **Pontos planejados:**
-    * Criação da página de autenticação (login/logout)
-    * Criação da página "Criar usuário"
+    * Finalização das configurações de CI/CD do front e ajustes finais:
+    * _Criação da página de autenticação (login/logout)_ (Opcional)
+    * _Criação da página "Criar usuário"_ (Opcional)
 
 ### Sprint 7
 * **Período:** 26/01 a 01/02
 * **Pontos planejados:**
-    * Criação da página "CRUD Alunos"
-    * Criação da página "CRUD Aulas"
+    * Criação da página de autenticação (login/logout)
+    * Criação da página "Criar usuário"
 
-### Sprint 8
+
+### Sprint 8 (2/3 do planejado)
 * **Período:** 02/02 a 08/02
 * **Pontos planejados:**
-    * Criação da página "Calendário de aulas"
+    * Criação da página "CRUD Alunos"
+    * Criação da página "CRUD Aulas"
 
 ### Sprint 9
 * **Período:** 09/02 a 15/02
 * **Pontos planejados:**
-    * Em planejamento...
+    * Criação da página "Calendário de aulas"
+
 
 ### Sprint 10
 * **Período:** 16/02 a 22/02
