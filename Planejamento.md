@@ -83,15 +83,12 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
       * Mover a pasta de configurações (config) um nível acima, de forma que fique externa ao projeto.
  
 
-### Sprint 4 (1/3 do plnejado)
+### Sprint 4 (1/3 do planejado)
 * **Ajustes finais na API**
 * **Período:** 05/01 a 11/01
 * **Pontos planejados:**
     * CRUD Alunos
     * CRUD Aulas 
-    * _Montagem dos protótipos do Front-end_ (Opcional)
-    * _Criação inicial do projeto em react e push pro repositório do Front_ (Opcional)
-    * _CI/CD do front-end_ (Opcional)
 
 ### Sprint 5
 * **Período:** 12/01 a 18/01
@@ -105,9 +102,7 @@ O projeto será feito utilizando-se metodologias ágeis. Mais especificamente, t
 ### Sprint 6
 * **Período:** 19/01 a 25/01
 * **Pontos planejados:**
-    * Finalização das configurações de CI/CD do front e ajustes finais:
-    * _Criação da página de autenticação (login/logout)_ (Opcional)
-    * _Criação da página "Criar usuário"_ (Opcional)
+    * Finalização das configurações de CI/CD do front e ajustes finais
 
 ### Sprint 7
 * **Período:** 26/01 a 01/02
